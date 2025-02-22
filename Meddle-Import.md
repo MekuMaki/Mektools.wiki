@@ -70,7 +70,7 @@ If **Mekrig** is selected instead of Vanilla, the following happens:
 | **Setting** | **Description** |
 |------------|----------------|
 | **Unparent Pole Targets** | Unparents elbow/knee pole targets from the hands/feet. **(Default: Off)** |
-| **Generate Spline Tail** | Experimental feature for **Spline-IK tail control**, enabled in [Add-on Preferences](../preferences). **(Default: Off)** |
+| **Generate Spline Tail** | Experimental feature for **Spline-IK tail control**, enabled in [Add-on Preferences](./preferences). **(Default: Off)** |
 
 > **Developer Note:**  
 > - The **Spline Tail** feature is currently in **prototype stage** and may not function correctly.  
@@ -82,7 +82,7 @@ If **Mekrig** is selected instead of Vanilla, the following happens:
 The Meddle Import window allows you to **select your Meddle-exported GLTF**.  
 - By default, the **file browser is filtered** to show **folders and `.gltf` files only**.  
 - The browser **opens to your default Meddle import directory**.  
-- You can **change this path** in the [Add-on Preferences](../preferences).  
+- You can **change this path** in the [Add-on Preferences](./preferences).  
 
 ---
 
