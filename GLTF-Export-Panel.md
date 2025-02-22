@@ -64,14 +64,3 @@ export_materials='NONE'
 
 ---
 
-## Summary
-
-- The **GLTF Export Panel** provides optimized `.glb` exports for **VFX editors**.  
-- **Animation Export** allows exporting **Blender Actions** with preset settings.  
-- **VFX Model Export** ensures **geometry compatibility** but requires **manual triangulation** before exporting.  
-- If needed, export settings can be **adjusted via issue tickets**.
-
-For further details, visit the [Preferences](./preferences) page or report any issues on **GitHub**.
-
-**Thank you for using Mektools!**
-
