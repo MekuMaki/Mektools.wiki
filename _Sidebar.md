@@ -1,5 +1,5 @@
 ## Mektools Wiki
-- [Home](Home)
+- [Home](Mektools-Wiki)
 - [Operator-&-Panel-IDs](Mektools-Operator-&-Panel-IDs)
 - [Addon Preferences](preferences)
 ## Panels
