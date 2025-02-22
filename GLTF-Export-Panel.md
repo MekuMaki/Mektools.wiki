@@ -9,7 +9,7 @@ preconfigured for easy import into **VFX editors**.
 
 | **Feature** | **Description** |
 |------------|----------------|
-| **Animation Export** | Opens a dropdown menu of available **Actions** in Blender. Select an action and export it as a `.glb` file, optimized for use in VFX editors. |
+| **Animation Export** | Opens a dropdown menu of available **Actions** in Blender. Select an action and export it as a `.glb` file, optimized for use in VFX editor. |
 
 ### Export Settings
 The animation export uses **Blender’s standard GLTF export** with these predefined settings:
@@ -38,7 +38,7 @@ export_materials='NONE'
 
 | **Feature** | **Description** |
 |------------|----------------|
-| **VFX Model Export** | Exports the selected object as a `.glb` file, using predefined settings for **VFX editing compatibility**. |
+| **VFX Model Export** | Exports the selected object as a `.glb` file, using predefined settings for **VFX editor compatibility**. |
 
 ### Export Settings
 The VFX model export follows these settings:
