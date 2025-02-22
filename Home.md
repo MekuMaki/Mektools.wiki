@@ -13,7 +13,7 @@ Mektools is an all-in-one Blender plugin that streamlines your **FFXIV** workflo
 - Seamless **export** workflows for bringing custom animations back into FFXIV  
 - Additional features for managing actors, rigs, and more
 
-While primarily focused on Final Fantasy XIV, Mektools may also support various additional 3D file formats. Its main purpose is to help you create high-quality renders and animations with ease—perfect for crafting **animation mods** that integrate seamlessly into your FFXIV experience.
+While primarily focused on Final Fantasy XIV Animations, Mektools may also support various modding workflows in the future. Its main purpose is to help you create high-quality renders and animations with ease—perfect for crafting **animation mods** that integrate seamlessly into your FFXIV experience.
 
 **Creators:**  
 - **Meku Maki**  
