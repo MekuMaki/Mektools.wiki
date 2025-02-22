@@ -36,8 +36,8 @@ You can download Mektools from **two sources**:
 
 | **Version** | **Description** | **Download Link** |
 |------------|----------------|----------------|
-| **Stable Release** | Recommended for most users. Latest tested version. | [Mektools Landing Page](https://mektools.carrd.co) |
-| **Development Branch** | Cutting-edge updates, but may contain bugs. Recommended for testers. | [GitHub Dev Branch](https://github.com/MekuMaki/Mektools/tree/dev) |
+| **Stable Release** | Recommended for most users. Latest tested version. | [Latest Version](https://github.com/MekuMaki/Mektools/archive/refs/heads/main.zip) |
+| **Development Branch** | Cutting-edge updates, but may contain bugs. Recommended for testers. | [DevBranch Version](https://github.com/MekuMaki/Mektools/archive/refs/heads/dev.zip) |
 
 > **Note:**  
 > Once you have installed **Mektools v1.7.3 or later**, you can update **directly from within Blender**  
