@@ -8,7 +8,7 @@ It works for both **Mekrig** and **Vanilla armatures**.
 ## File Browser Behavior
 
 - The export window **has no file filter**.
-- The default save location is set in the **Add-on Preferences → Paths Tab**.
+- The default save location is set in the **[Add-on Preferences](./preferences) → Paths Tab**.
 - If no path is set, Blender will open the **last used file location**.
 
 ---
