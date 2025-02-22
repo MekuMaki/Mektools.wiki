@@ -45,6 +45,21 @@ You can download Mektools from **two sources**:
 
 ---
 
+## 🔹 Installing Meddle (Optional but Recommended)
+
+Meddle is required for **Meddle Import features** to work properly in Mektools.  
+If you plan on using these features, install **Meddle** before proceeding.
+
+### **To Install Meddle:**
+1. Download the **latest release** from [Meddle GitHub](https://github.com/PassiveModding/MeddleTools/releases).
+2. Open **Blender → Edit → Preferences → Add-ons**.
+3. Click **Install...**, select the **Meddle ZIP file**, and click **Install Add-on**.
+4. **Enable Meddle** in the **Add-ons Tab**.
+
+> **Note:** If you do not use Meddle, you can **skip this step**.
+
+---
+
 ## 🛠️ Installing Mektools
 
 ### **1. Open Blender & Access Preferences**
@@ -89,7 +104,7 @@ You can manually update it at any time using the **Update Button** in the [Info 
 To perform a **fresh install** or remove Mektools completely:
 1. Go to **Edit → Preferences → Get-Extensions**.
 2. Search for **Mektools**.
-3. Click **the dropdown on the right** and select Uninstall.
+3. Click **the dropdown on the right** and select **Uninstall**.
 4. Restart Blender before installing a new version.
 
 ---
@@ -99,3 +114,4 @@ If you encounter any issues during installation, check the [Mektools Wiki](./Hom
 or open an issue on **[GitHub](https://github.com/MekuMaki/Mektools/issues)**.
 
 **Thank you for using Mektools!**
+
