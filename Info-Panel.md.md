@@ -16,12 +16,12 @@ The **Info Panel** in Mektools is your quick-access hub for links, updates, and 
 ## Developer Notes
 
 
->**1** This compares your local `manifest.json` (which stores current version and branch) with the online manifest on the corresponding Git branch to determine if an update is available.
+>**1.** This compares your local `manifest.json` (which stores current version and branch) with the online manifest on the corresponding Git branch to determine if an update is available.
 
->**2** Only the `mektools` folder is transferred after unzipping. Other files in the repository aren’t included in the update process.
+>**2.** Only the `mektools` folder is transferred after unzipping. Other files in the repository aren’t included in the update process.
 
  
->**3** This is not a true in-place restart. A new Blender process is opened, and the old one is shut down.
+>**3.** This is not a true in-place restart. A new Blender process is opened, and the old one is shut down.
 
 ---
 
