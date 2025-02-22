@@ -43,7 +43,7 @@ Use them **at your own discretion** and feel free to provide feedback.
 | **Setting** | **Description** |
 |------------|----------------|
 | **Import Spline Tail** | Adds an **experimental option** in [Meddle Import](./meddle-import) to generate a **Spline-IK** for tails. |
-| **Import Pose** | Adds an **import pose button** to the [Pose Helper](./pose-helper) panel. |
+| **Import Pose** | Adds an **import pose button** to the [Pose Helper](./Pose-Panel) panel. |
 | **Actors** | Adds the [Actors Panel](./Actor-Panel), allowing you to manage different armatures more easily. |
 
 ---
