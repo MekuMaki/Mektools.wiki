@@ -1,8 +1,10 @@
 ## Mektools Wiki
 - [Home](home)
-- [Operator-&-Panel-IDs](Mektools-Operator-&-Panel-IDs)
-- [Addon Preferences](preferences)
+- [Install Guide](installation-guide)
+- [Guides](Guides)
+
 ## Panels
+- [Addon Preferences](preferences)
 - [Info Panel](Info-Panel)
 - [Import Panel](Import-Panel)
   - [Meddle Import](meddle-import)
@@ -13,5 +15,5 @@
 - [Actor Panel](Actor-Panel)
 
 ## Other Resources
-- [Guides](Guides)
+- [Operator-&-Panel-IDs](Mektools-Operator-&-Panel-IDs)
 - [Assets](Assets)
