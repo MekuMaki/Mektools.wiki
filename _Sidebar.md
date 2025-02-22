@@ -1,7 +1,7 @@
 ## Mektools Wiki
 - [Home](Home)
 - [IDs](ids)
-
+- [Addon Preferences](preferences)
 ## Panels
 - [Info Panel](Info-Panel)
 - [Import Panel](Import-Panel)
