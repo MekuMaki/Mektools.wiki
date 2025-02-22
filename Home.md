@@ -20,7 +20,7 @@ While primarily focused on Final Fantasy XIV Animations, Mektools may also suppo
 - **Shino Mythmaker**
 
 ---
-- [Addon Preferences](./Addon-Preferences)
+- [Addon Preferences](./preferences)
   Plugin Preferences for General, Experimental and Legacy features as well as default-file-paths
   
 
