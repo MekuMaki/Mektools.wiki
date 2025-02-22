@@ -3,6 +3,10 @@
 The **Meddle Import** panel allows you to import character models exported with the Meddle FFXIV plugin.  
 This feature is deeply integrated into Meddle, and some settings rely on Blender’s default GLTF importer.
 
+> **About Pose preservation:**  
+> - since 1.7.3 selecting "Vanilla" on import will preserve the pose of the model. 
+> - using "Mekrig" as the armature option will reset the pose before Mekrig migration
+
 ---
 
 ## GLTF Import Settings
