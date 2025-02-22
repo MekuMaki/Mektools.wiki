@@ -14,11 +14,11 @@ Some of these functions are **legacy features** and are either undocumented or s
 
 | **Legacy**         | **Description** |
 |--------------------|----------------|
-| **Import Shaders** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
-| **Apply Shaders**  | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
-| **Rigs**           | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). Allows importing individual Mektools rigs for a selected race **without** any mesh. Useful for rig prototyping. |
-| **Fix Backface Culling** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
-| **Clear Custom Normals** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
+| **Import Shaders** | **Legacy feature**. Can be enabled in the [Legacy Settings](./preferences). This button is **undocumented**. |
+| **Apply Shaders**  | **Legacy feature**. Can be enabled in the [Legacy Settings](./preferences). This button is **undocumented**. |
+| **Rigs**           | **Legacy feature**. Can be enabled in the [Legacy Settings](./preferences). Allows importing individual Mektools rigs for a selected race **without** any mesh. Useful for rig prototyping. |
+| **Fix Backface Culling** | **Legacy feature**. Can be enabled in the [Legacy Settings](./preferences). This button is **undocumented**. |
+| **Clear Custom Normals** | **Legacy feature**. Can be enabled in the [Legacy Settings](./preferences). This button is **undocumented**. |
 | **Clear Parents** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). Removes parenting from selected objects **while keeping transforms**. **Undocumented**. |
 
 ---
@@ -40,6 +40,6 @@ For additional settings and preferences, visit the [Add-on Preferences](../prefe
 - Several functions are **legacy features** and remain **undocumented**.
 - **TexTools Import** is outdated and may be removed in future updates.
 
-For further details, refer to the [Home](./Home.md) page or visit specific documentation pages.
+For further details, refer to the [Home](wiki) page or visit specific documentation pages.
 
 **Thank you for using Mektools!**
