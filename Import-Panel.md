@@ -12,7 +12,7 @@ Some of these functions are **legacy features** and are either undocumented or s
 | **Meddle Import**  | Available **only if Meddle is installed**. Allows importing a character model exported with the Meddle FFXIV plugin. See [Meddle Import Documentation](./meddle-import) for more details. |
 | **TexTools Import** | Imports character models from TexTools. **This feature is outdated** and is either being deprecated or revised. It is currently **undocumented**. |
 
-| **Legacy**        | **Description** |
+| **Legacy**         | **Description** |
 |--------------------|----------------|
 | **Import Shaders** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
 | **Apply Shaders**  | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
