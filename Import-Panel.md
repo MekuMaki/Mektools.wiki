@@ -32,14 +32,3 @@ Some of these functions are **legacy features** and are either undocumented or s
 For additional settings and preferences, visit the [Add-on Preferences](./preferences) page.
 
 ---
-
-## Summary
-
-- The **Import Panel** provides tools for bringing FFXIV models into Blender.
-- **Meddle Import** is the primary supported method for importing characters.
-- Several functions are **legacy features** and remain **undocumented**.
-- **TexTools Import** is outdated and may be removed in future updates.
-
-For further details, refer to the [Home](../wiki) page or visit specific documentation pages.
-
-**Thank you for using Mektools!**
