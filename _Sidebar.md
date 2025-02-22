@@ -7,6 +7,8 @@
 - [Import Panel](Import-Panel)
   - [Meddle Import](meddle-import)
 - [Pose Panel](Pose-Panel)
+  - [Pose Import](Pose-Import)
+  - [Pose Export](Pose-Export)
 - [GLTF Export Panel](GLTF-Export-Panel)
 - [Actor Panel](Actor-Panel)
 
