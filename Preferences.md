@@ -40,11 +40,11 @@ Otherwise, Blender will open the **last used file location**.
 These features are **still in development** and **may not work as expected**.  
 Use them **at your own discretion** and feel free to provide feedback.
 
-| **Setting** | **Description** |
-|------------|----------------|
-| **Import Spline Tail** | Adds an **experimental option** in [Meddle Import](./meddle-import) to generate a **Spline-IK** for tails. |
-| **Import Pose** | Adds an **import pose button** to the [Pose Helper](./Pose-Panel) panel. |
-| **Actors** | Adds the [Actors Panel](./Actor-Panel), allowing you to manage different armatures more easily. |
+| **Setting** | **Description** | **Default** |
+|------------|----------------|------------|
+| **Import Spline Tail** | Adds an **experimental option** in [Meddle Import](./meddle-import) to generate a **Spline-IK** for tails. | ❌ Off |
+| **Import Pose** | Adds an **import pose button** to the [Pose Helper](./Pose-Panel) panel. | ❌ Off |
+| **Actors** | Adds the [Actors Panel](./Actor-Panel), allowing you to manage different armatures more easily. | ❌ Off |
 
 ---
 
@@ -53,14 +53,14 @@ Use them **at your own discretion** and feel free to provide feedback.
 These are **deprecated** features that Mektools **no longer actively supports**.  
 However, if you **still need them**, you can enable them here.
 
-| **Setting** | **Description** |
-|------------|----------------|
-| **Import Shaders** | Adds the **Import Shaders** button to the [Import Panel](./import-panel). |
-| **Apply Shaders** | Adds the **Apply Shaders** button to the [Import Panel](./import-panel). |
-| **Fix Backface Culling** | Adds the **Fix Backface Culling** button to the [Import Panel](./import-panel). |
-| **Clear Custom Split Normals** | Adds the **Clear Custom Split Normals** button to the [Import Panel](./import-panel). |
-| **Clear Parents** | Adds the **Clear Parents** button to the [Import Panel](./import-panel). |
-| **Import Rigs** | Adds the **Import Rigs** button to the [Import Panel](./import-panel). |
+| **Setting** | **Description** | **Default** |
+|------------|----------------|------------|
+| **Import Shaders** | Adds the **Import Shaders** button to the [Import Panel](./import-panel). | ❌ Off |
+| **Apply Shaders** | Adds the **Apply Shaders** button to the [Import Panel](./import-panel). | ❌ Off |
+| **Fix Backface Culling** | Adds the **Fix Backface Culling** button to the [Import Panel](./import-panel). | ❌ Off |
+| **Clear Custom Split Normals** | Adds the **Clear Custom Split Normals** button to the [Import Panel](./import-panel). | ❌ Off |
+| **Clear Parents** | Adds the **Clear Parents** button to the [Import Panel](./import-panel). | ❌ Off |
+| **Import Rigs** | Adds the **Import Rigs** button to the [Import Panel](./import-panel). | ❌ Off |
 
 ---
 
