@@ -25,13 +25,5 @@ The **Info Panel** in Mektools is your quick-access hub for links, updates, and 
 
 ---
 
-## Summary
-
-- The **Info Panel** centralizes your most important Mektools actions (support, documentation, and updates).  
-- If you encounter any issues, please report them via GitHub Issues so we can track and resolve them efficiently.  
-- For further documentation, see our [Home](../wiki) page or reference the other panels in this Wiki.
-
-**Thank you for using Mektools!**
-
 
 
