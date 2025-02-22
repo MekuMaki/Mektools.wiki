@@ -76,7 +76,7 @@ This is your go-to for step-by-step instructions and behind-the-scenes insights.
 - **Wiki** and **Issues** direct you to comprehensive documentation and efficient support channels  
 - **Update/Download** & **Restart** streamline the upgrade process  
 
-For more details on other panels and features, check out our [Home](./Home.md) page or open an issue if you need assistance.
+For more details on other panels and features, check out our [Home](https://github.com/MekuMaki/Mektools/wiki) page or open an issue if you need assistance.
 
 **Thank you for using Mektools!**
 
