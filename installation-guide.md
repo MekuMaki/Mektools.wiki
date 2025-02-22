@@ -49,12 +49,12 @@ You can download Mektools from **two sources**:
 
 ### **1. Open Blender & Access Preferences**
 - Open Blender.
-- Go to **Edit → Preferences → Add-ons**.
-- Click **Install…** at the top-right corner.
+- Go to **Edit → Preferences → Get-Extensions**.
+- Click the **drop-down menu** at the top-right corner and select **"Install from Disk"**.
 
 ### **2. Install the Mektools ZIP**
 - Locate the **Mektools ZIP file** you downloaded.
-- Select it and click **Install Add-on**.
+- Select it and click **Install from Disk**.
 
 ### **3. Enable Mektools**
 - In the **Add-ons tab**, search for **Mektools**.
@@ -87,9 +87,9 @@ You can manually update it at any time using the **Update Button** in the [Info 
 
 ## ❌ Uninstalling Mektools (Fresh Install)
 To perform a **fresh install** or remove Mektools completely:
-1. Go to **Edit → Preferences → Add-ons**.
+1. Go to **Edit → Preferences → Get-Extensions**.
 2. Search for **Mektools**.
-3. Click **Remove**.
+3. Click **the dropdown on the right** and select Uninstall.
 4. Restart Blender before installing a new version.
 
 ---
