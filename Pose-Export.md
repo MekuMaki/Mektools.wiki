@@ -31,15 +31,15 @@ It works for both **Mekrig** and **Vanilla armatures**.
 
 During export, you can **toggle** which **bone groups** to include in the `.pose` file.
 
-| **Bone Group** | **Description** |
-|--------------|----------------|
-| **Hair** | Includes bones related to hair movement. |
-| **Face** | Includes bones controlling facial expressions. |
-| **Hand L** | Includes bones for the **left hand**. |
-| **Hand R** | Includes bones for the **right hand**. |
-| **Tail** | Includes bones controlling the character’s tail. |
-| **Gear** | Includes bones associated with **equipped gear**. |
-| **Body** | Includes **main body bones**, excluding the above groups. |
+| **Bone Group** | **Description** | **Default** |
+|--------------|----------------|------------|
+| **Hair** | Includes bones related to hair movement. | ✅ On |
+| **Face** | Includes bones controlling facial expressions. | ✅ On |
+| **Hand L** | Includes bones for the **left hand**. | ✅ On |
+| **Hand R** | Includes bones for the **right hand**. | ✅ On |
+| **Tail** | Includes bones controlling the character’s tail. | ✅ On |
+| **Gear** | Includes bones associated with **equipped gear**. | ✅ On |
+| **Body** | Includes **main body bones**, excluding the above groups. | ✅ On |
 
 > **Note:**  
 > - These groups are **currently hardcoded** in `bonegroups.json`.  
