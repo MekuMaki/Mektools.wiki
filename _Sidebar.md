@@ -1,6 +1,6 @@
 ## Mektools Wiki
 - [Home](Home)
-
+- [IDs](ids)
 
 ## Panels
 - [Info Panel](Info-Panel)
