@@ -29,7 +29,7 @@ Some of these functions are **legacy features** and are either undocumented or s
 - The **TexTools Import** is currently outdated and may be removed or reworked in the future.
 - Several buttons in this panel are **legacy features** and will not be documented unless they are updated or replaced.
 
-For additional settings and preferences, visit the [Add-on Preferences](../preferences) page.
+For additional settings and preferences, visit the [Add-on Preferences](./preferences) page.
 
 ---
 
