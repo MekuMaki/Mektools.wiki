@@ -1,4 +1,4 @@
-# Mektools Operator & Panel IDs (Compact)
+# Mektools Operator & Panel IDs 
 
 This page lists all **panel** and **operator** IDs in the Mektools codebase.  
 Check these IDs first to avoid collisions when adding new features.
