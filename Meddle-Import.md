@@ -86,15 +86,3 @@ The Meddle Import window allows you to **select your Meddle-exported GLTF**.
 
 ---
 
-## Summary
-
-- **Meddle Import** allows you to bring in character models from Meddle’s FFXIV export.  
-- Most settings **modify Blender’s GLTF importer**, while others are **Mektools-specific optimizations**.  
-- **Mekrig** provides additional rigging features compared to **Vanilla**, including **rig merging and cleanup**.  
-- Shader issues are handled **by Meddle, not Mektools**.  
-- Experimental features (such as **Spline-IK Tail**) are in early development.  
-
-For more information on general import settings, visit the [Import Panel](./Import-Panel).  
-For add-on configuration options, visit the [Add-on Preferences](./preferences).  
-
-**Thank you for using Mektools!**
