@@ -10,11 +10,11 @@ You can access the **Add-on Preferences** in Blender under:
 
 ## General Settings
 
-| **Setting** | **Description** |
-|------------|----------------|
-| **Check for Updates on Startup** | Automatically checks for updates **once**, 3 seconds after Blender starts. Fetches only the `manifest.json` from GitHub. If this causes issues, disable it. **(Default: On)** [More info](./info-panel). |
-| **Pose Mode Toggle** | Adds a quick toggle button to switch between **Object Mode** and **Pose Mode**. Useful for Blender beginners. **(Default: Off)** |
-| **Transform Tools** | Adds commonly used transform tools to the **Pose Helper** panel. Helps newer Blender users. **(Default: Off)** |
+| **Setting** | **Description** | **Default** |
+|------------|----------------|------------|
+| **Check for Updates on Startup** | Automatically checks for updates **once**, 3 seconds after Blender starts. Fetches only the `manifest.json` from GitHub. If this causes issues, disable it. [More info](./info-panel). | ✅ On |
+| **Pose Mode Toggle** | Adds a quick toggle button to switch between **Object Mode** and **Pose Mode**. Useful for Blender beginners. | ❌ Off |
+| **Transform Tools** | Adds commonly used transform tools to the **Pose Helper** panel. Helps newer Blender users. | ❌ Off |
 
 ---
 
