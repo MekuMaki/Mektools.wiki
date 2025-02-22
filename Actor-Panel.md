@@ -38,13 +38,3 @@ This feature is **actively evolving**. Planned capabilities include:
 - **Rig Updates**, such as switching to newer or different rig setups (e.g., different FFXIV races)
 
 ---
-
-## Summary
-
-- The **Actor Panel** consolidates armature (actor) management, aiming for faster scene navigation.  
-- It’s an **opt-in experimental** feature, so be prepared for changes as it’s refined.  
-- If you run into any issues or have suggestions, please [open an issue](./Issues.md).  
-
-For more information on Mektools’ other panels and features, visit the [Home](../wiki) page or check the rest of this Wiki.
-
-**Thank you for using Mektools!**
