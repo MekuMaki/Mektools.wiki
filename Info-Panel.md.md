@@ -2,36 +2,37 @@
 
 The **Info Panel** in Mektools is your quick-access hub for links, updates, and troubleshooting. Here’s a concise overview:
 
-| **Button**            | **Description**                                                                                                                                                        |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Support & Links**   | Takes you to the [Mektools Landing Page](https://mektools.carrd.co). Includes the latest download, financial support options, and additional resources.               |
-| **Wiki**             | Opens our GitHub Wiki, containing detailed documentation for each button/feature and developer insights.                                                               |
-| **Issues**           | Direct link to GitHub Issues for reporting bugs, requesting features, or asking for help.                                                                              |
-| **Update Check\*1**   | Manually checks if there’s a newer version on your current Git branch. If an update is found, a **Download** button appears.                                           |
-| **Download\*2**       | Fetches the updated source from the matching GitHub branch. Only the `mektools` folder is unzipped into your Blender add-ons directory, then a **Restart** button appears. |
-| **Restart\*3**        | Opens a **new** Blender instance and closes the current one, ensuring your newly updated Mektools version is fully loaded.                                            |
+| **Button**             | **Description**                                                                                                                                                      |
+|------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Support & Links**    | Links to the [Mektools Landing Page](https://mektools.carrd.co), containing the latest downloads, ways to support the devs, and other resources.                     |
+| **Wiki**              | Opens the GitHub Wiki, where you’ll find detailed documentation for each feature and dev insights.                                                                   |
+| **Issues**            | Takes you to the GitHub Issues page for bug reports, feature requests, or help.                                                                                      |
+| **Update Check¹**      | Manually checks for a newer version on your current Git branch. If found, a **Download** button appears.                                                            |
+| **Download²**          | Fetches the updated source from the matching GitHub branch, unzips only the `mektools` folder into your Blender add-ons directory, then shows a **Restart** button. |
+| **Restart³**           | Opens a **new** Blender instance, then closes the current one to fully load the newly installed Mektools version.                                                   |
 
 ---
 
 ## Developer Notes
 
-**\*1 Update Check**  
-- The plugin compares your local `manifest.json` (storing current version & branch) against the corresponding GitHub branch manifest to see if an update is available.
+**¹**  
+> This compares your local `manifest.json` (which stores current version and branch) with the online manifest on the corresponding Git branch to determine if an update is available.
 
-**\*2 Download**  
-- Only the `mektools` folder is moved after unzipping; other files in the repository are not included.
+**²**  
+> Only the `mektools` folder is transferred after unzipping. Other files in the repository aren’t included in the update process.
 
-**\*3 Restart**  
-- This isn’t a true in-place restart. We open a **new Blender process**, then close the old one.
+**³**  
+> This is not a true in-place restart. A new Blender process is opened, and the old one is shut down.
 
 ---
 
 ## Summary
 
 - The **Info Panel** centralizes your most important Mektools actions (support, documentation, and updates).  
-- If you encounter any issues, please report them through [GitHub Issues](./Issues.md) so we can track and resolve them efficiently.  
-- For other documentation needs, see our [Wiki](./Home.md) or the links in this panel.
+- If you encounter any issues, please report them via GitHub Issues so we can track and resolve them efficiently.  
+- For further documentation, see our [Home](./Home.md) page or reference the other panels in this Wiki.
 
-Thank you for using Mektools!
+**Thank you for using Mektools!**
+
 
 
