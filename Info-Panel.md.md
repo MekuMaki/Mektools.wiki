@@ -4,7 +4,7 @@ The **Info Panel** in Mektools is your quick-access hub for updates, support res
 
 ---
 
-## :heart: Support & Links 
+## Support & Links 
 **Clicking this button takes you to:**  
 [**mektools.carrd.co**](https://mektools.carrd.co)  
 where you’ll find:
@@ -17,7 +17,7 @@ If you’d like to share Mektools with others, please use our **carrd.co** link.
 
 ---
 
-## :question: Wiki
+## Wiki
 **Purpose:**  
 - Opens the **GitHub Wiki** for Mektools  
 - Contains detailed info for every button and feature  
@@ -27,7 +27,7 @@ This is your go-to for step-by-step instructions and behind-the-scenes insights.
 
 ---
 
-## :bookmark: Issues
+##  Issues
 **Purpose:**  
 - Takes you to the **GitHub Issues** page  
 - Lets you report bugs, request features, or ask for help  
@@ -38,7 +38,7 @@ This is your go-to for step-by-step instructions and behind-the-scenes insights.
 
 ---
 
-## :arrows_counterclockwise: Update Check
+##  Update Check
 **Purpose:**  
 - Manually checks if there’s a newer version of Mektools on your current Git branch  
 - If a new version is found, a **Download** button will appear  
@@ -48,7 +48,7 @@ This is your go-to for step-by-step instructions and behind-the-scenes insights.
 
 ---
 
-## :arrow_down: Download Button (Appears When an Update Is Available)
+##  Download Button (Appears When an Update Is Available)
 **What Happens When You Click It:**  
 1. **Downloads** the updated source from the matching GitHub branch  
 2. **Unzips** the `mektools` folder into your Blender add-ons directory  
@@ -59,7 +59,7 @@ This is your go-to for step-by-step instructions and behind-the-scenes insights.
 
 ---
 
-## :arrows_counterclockwise: Restart Button
+##  Restart Button
 **Purpose:**  
 - **Launches a new Blender instance**  
 - **Closes** your old instance  
