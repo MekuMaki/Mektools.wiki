@@ -39,14 +39,3 @@ This panel only appears when an **armature is selected**.
 | **Selection Reset** | Resets **only the selected bones** to their default transform (position, rotation, and scale). |
 
 ---
-
-## Summary
-
-- The **Pose Panel** is only visible when an armature is selected.  
-- **Pose Import & Export** provide `.pose` file support (Import must be enabled in Preferences).  
-- **Transform controls** are **optional** and must be enabled in Preferences.  
-- **Reset functions** help quickly reset poses for selected bones or the entire armature.  
-
-For further details, visit the [Preferences](./preferences) page or check the dedicated guides for [Pose Import](./pose-import) and [Pose Export](./pose-export).
-
-**Thank you for using Mektools!**
