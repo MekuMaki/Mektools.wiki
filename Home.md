@@ -1,13 +1,19 @@
 # Mektools Wiki
 
-Welcome to the official Wiki for **Mektools**, a Blender plugin designed to streamline your workflow. This Wiki will grow over time, so check back often for new content and updates.
+Welcome to the official Wiki for **Mektools**, a comprehensive Blender plugin designed to simplify import, pose, and export workflows for **Final Fantasy XIV (FFXIV)** models. Developed by **Meku Maki** and **Shino Mythmaker**, Mektools provides an evolving set of tools aimed at helping FFXIV modders work quickly and efficiently—whether you’re creating new animations, rendering characters, or developing custom mods.
 
 ---
 
 ## Introduction
 
 **What is Mektools?**  
-Mektools is a Blender plugin that provides specialized tools for mechanical or hard-surface modeling, as well as features for importing, posing, exporting, and more.
+Mektools is an all-in-one Blender plugin that streamlines your **FFXIV** workflow by offering:  
+- Specialized **import** options for FFXIV character models and assets  
+- A powerful **pose** system and compatible rig for **animation** and rendering  
+- Seamless **export** workflows for bringing custom animations back into FFXIV  
+- Additional features for managing actors, rigs, and more
+
+While primarily focused on Final Fantasy XIV, Mektools may also support various additional 3D file formats. Its main purpose is to help you create high-quality renders and animations with ease—perfect for crafting **animation mods** that integrate seamlessly into your FFXIV experience.
 
 **Creators:**  
 - **Meku Maki**  
@@ -20,31 +26,30 @@ Mektools is a Blender plugin that provides specialized tools for mechanical or h
 Below is a quick index of the primary panels and guides in Mektools. Click on a link to learn more about each one:
 
 1. [Info Panel](./Info-Panel.md)  
-   Overview of plugin status, quick tips, and important notes.
+   Overview of the plugin status, version info, and quick tips.
 
 2. [Import Panel](./Import-Panel.md)  
-   Tools and options for bringing assets into your Blender scene.
+   Tools and options for bringing FFXIV character models and other 3D assets into Blender.
 
 3. [Pose Panel](./Pose-Panel.md)  
-   Features and workflows for posing your models.
+   Features for adjusting poses, rigging, and working with animation workflows geared toward FFXIV.
 
 4. [GLTF Export Panel](./GLTF-Export-Panel.md)  
-   Settings and procedures for exporting your models in GLTF format.
+   Settings and procedures for exporting your models—useful if you need to convert or share assets in modern formats.
 
 5. [Actor Panel](./Actor-Panel.md)  
-   Tools for managing actors, rigs, or character-specific functions.
+   Tools for managing actors, rigs, or character-specific functions, essential for FFXIV characters and animations.
 
 6. [Guides](./Guides.md)  
-   Step-by-step tutorials, best practices, and additional resources.
+   In-depth tutorials, best practices, and additional resources for working with FFXIV assets, animation mods, and more.
 
 ---
 
 ## Contributing
 
-If you have suggestions or encounter any issues, feel free to open an issue in the GitHub repository or add your own notes to these Wiki pages. We appreciate all contributions that help make Mektools better for everyone!
+If you have suggestions or encounter any issues, feel free to open an issue in the GitHub repository or contribute directly to these Wiki pages. We appreciate all contributions that help make Mektools more powerful and user-friendly—especially for FFXIV modding!
 
 ---
 
-Thank you for using Mektools!  
+Thank you for using Mektools, and happy creating!  
 ― The Mektools Dev Team
-
