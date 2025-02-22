@@ -73,6 +73,7 @@ You can set the **Pose Import Default Filepath** in the **Paths Tab** of the **A
 > **Developer Note:**  
 > - If **all** constrained bones were reset here, **Mekrig bones would be affected as well**, which is **not desirable**.  
 > - This function specifically targets **only Vanilla bones**.
+> - Currently we use outdated bone collections for this. This will be fixed in the future once we have proper dynamic popularization of bone groups for this
 
 ### **10. Reset Root Bone Rotation**
 - Resets the rotation of the **root bone**.
