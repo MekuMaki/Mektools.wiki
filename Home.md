@@ -21,9 +21,9 @@ While primarily focused on Final Fantasy XIV Animations, Mektools may also suppo
 
 ---
 
-## Index of Pages
+## Index of Panels
 
-Below is a quick index of the primary panels and guides in Mektools. Click on a link to learn more about each one:
+Below is a quick overview of the primary panels in Mektools. Click on a link to learn more about each one:
 
 1. [Info Panel](./Info-Panel.md)  
    Overview of the plugin status, version info, and quick tips.
@@ -32,16 +32,25 @@ Below is a quick index of the primary panels and guides in Mektools. Click on a 
    Tools and options for bringing FFXIV character models and other 3D assets into Blender.
 
 3. [Pose Panel](./Pose-Panel.md)  
-   Features for adjusting poses, rigging, and working with animation workflows geared toward FFXIV.
+   Features for adjusting poses, rigging, and working with animations for FFXIV.
 
 4. [GLTF Export Panel](./GLTF-Export-Panel.md)  
-   Settings and procedures for exporting your models—useful if you need to convert or share assets in modern formats.
+   Settings and procedures for exporting your models—ideal for format conversions or sharing assets.
 
 5. [Actor Panel](./Actor-Panel.md)  
    Tools for managing actors, rigs, or character-specific functions, essential for FFXIV characters and animations.
 
-6. [Guides](./Guides.md)  
-   In-depth tutorials, best practices, and additional resources for working with FFXIV assets, animation mods, and more.
+---
+
+## Other Resources
+
+- [Guides](./Guides.md)  
+  In-depth tutorials, best practices, and additional resources for working with FFXIV assets, animation mods, and more.
+
+- [Assets](./Assets.md)  
+  Information on preconfigured rigs, reference models, and other downloadable assets.
+
+*(Add or remove links here as needed for the rest of your wiki content.)*
 
 ---
 
