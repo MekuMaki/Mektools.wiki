@@ -45,6 +45,6 @@ This feature is **actively evolving**. Planned capabilities include:
 - It’s an **opt-in experimental** feature, so be prepared for changes as it’s refined.  
 - If you run into any issues or have suggestions, please [open an issue](./Issues.md).  
 
-For more information on Mektools’ other panels and features, visit the [Home](./Home.md) page or check the rest of this Wiki.
+For more information on Mektools’ other panels and features, visit the [Home](./wiki) page or check the rest of this Wiki.
 
 **Thank you for using Mektools!**
