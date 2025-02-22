@@ -52,8 +52,8 @@ If you plan on using these features, install **Meddle** before proceeding.
 
 ### **To Install Meddle:**
 1. Download the **latest release** from [Meddle GitHub](https://github.com/PassiveModding/MeddleTools/releases).
-2. Open **Blender → Edit → Preferences → Add-ons**.
-3. Click **Install...**, select the **Meddle ZIP file**, and click **Install Add-on**.
+2. Open **Blender → Edit → Preferences → Get-Extensions**.
+3. Click the **drop-down menu** at the top-right corner and select **"Install from Disk"**, select the **Meddle ZIP file**, and click **Install from Disk**.
 4. **Enable Meddle** in the **Add-ons Tab**.
 
 > **Note:** If you do not use Meddle, you can **skip this step**.
