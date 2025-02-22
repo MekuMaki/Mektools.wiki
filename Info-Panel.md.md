@@ -1,86 +1,82 @@
 # Info Panel
 
-The **Info Panel** in Mektools serves as a quick-access hub for version updates, support links, and troubleshooting resources. Here’s an overview of each element in the panel:
+The **Info Panel** in Mektools is your quick-access hub for updates, support resources, and troubleshooting. Below is an overview of each button and its purpose.
 
 ---
 
-## Support & Links
+## :heart: Support & Links 
+**Clicking this button takes you to:**  
+[**mektools.carrd.co**](https://mektools.carrd.co)  
+where you’ll find:
+- Latest download links for Mektools  
+- Options to support us financially  
+- Additional resources and social links  
 
-- **Description:**  
-  Clicking **Support & Links** takes you to our [landing page](https://mektools.carrd.co).  
-- **What’s on the landing page?**  
-  - The latest version download link for Mektools  
-  - Ways to support the developers financially  
-  - Other resources related to Mektools  
-- **Preferred Sharing Link:**  
-  If you want to share Mektools with others, we’d appreciate using the landing page URL so new users can easily find all relevant information.
-
----
-
-## Wiki Button
-
-- **Description:**  
-  The **Wiki** button sends you directly to our GitHub Wiki.  
-- **Purpose:**  
-  - Access detailed documentation for each button and feature in Mektools  
-  - View developer comments and troubleshooting steps  
-  - Learn about ongoing or planned features
+**Preferred Sharing Link**  
+If you’d like to share Mektools with others, please use our **carrd.co** link. It ensures people see the most up-to-date info and download options.
 
 ---
 
-## Issues Button
+## :question: Wiki
+**Purpose:**  
+- Opens the **GitHub Wiki** for Mektools  
+- Contains detailed info for every button and feature  
+- Includes developer notes and troubleshooting guides  
 
-- **Description:**  
-  The **Issues** button takes you to our GitHub Issues page.  
-- **Purpose:**  
-  - Report bugs, request features, or ask for clarification  
-  - Helps us stay organized and track issues more efficiently than direct messaging  
-  - We highly recommend using Issues on GitHub if you experience any problems
-
----
-
-## Update Icon
-
-- **Description:**  
-  The button with the circular arrow (update icon) manually checks for a new version of Mektools on your current Git branch.  
-- **How It Works:**  
-  - If you’re on the **main branch** version, it verifies whether a newer release is available.  
-  - If a new update is found, a **Download** button will appear for you to install the latest version.  
-- **Developer Note (manifest.json):**  
-  - Your **current version** and **branch** are stored in `manifest.json`.  
-  - Mektools compares your local manifest against the online manifest in the same Git branch.
+This is your go-to for step-by-step instructions and behind-the-scenes insights.
 
 ---
 
-## Download Button (When Update is Available)
+## :bookmark: Issues
+**Purpose:**  
+- Takes you to the **GitHub Issues** page  
+- Lets you report bugs, request features, or ask for help  
+- Keeps everything organized for faster support  
 
-- **Description:**  
-  Appears if the update check finds a newer version.  
-- **Function:**  
-  1. **Download New Version** – Fetches the updated source from the corresponding GitHub branch.  
-  2. **Unzip & Install** – Automatically extracts only the `mektools` folder from the ZIP and places it into your Blender Add-ons directory.  
-  3. **Restart Prompt** – After installation, the button changes to **Restart** so you can finalize the update.
+> **Developer Note:**  
+> We strongly prefer GitHub Issues over direct messages. It helps us track and resolve problems more efficiently.
 
 ---
 
-## Restart Button
+## :arrows_counterclockwise: Update Check
+**Purpose:**  
+- Manually checks if there’s a newer version of Mektools on your current Git branch  
+- If a new version is found, a **Download** button will appear  
 
-- **Description:**  
-  Replaces the **Download** button after a successful update, prompting you to relaunch Blender.  
-- **How It Works:**  
-  - **Opens a new Blender instance** and **closes** the current one.  
-  - This ensures the newly installed version of Mektools is fully loaded.  
-- **Developer Note:**  
-  - This isn’t a true “restart” of the same process. It launches a **new** Blender process, then closes the old one.  
+> **Developer Note:**  
+> Your **current version** and **branch** are stored in `manifest.json`. Mektools compares it to the online manifest in the same branch to decide if an update is available.
+
+---
+
+## :arrow_down: Download Button (Appears When an Update Is Available)
+**What Happens When You Click It:**  
+1. **Downloads** the updated source from the matching GitHub branch  
+2. **Unzips** the `mektools` folder into your Blender add-ons directory  
+3. Reveals a **Restart** button to finalize your update
+
+> **Developer Note:**  
+> We only move the `mektools` folder after unzipping. Other files from the repository aren’t copied over.
+
+---
+
+## :arrows_counterclockwise: Restart Button
+**Purpose:**  
+- **Launches a new Blender instance**  
+- **Closes** your old instance  
+- Ensures the newly updated Mektools version is fully loaded
+
+> **Developer Note:**  
+> This isn’t a true “in-place restart.” We essentially open a new Blender process, then exit the old one.
 
 ---
 
 ## Summary
+- **Info Panel** centralizes all essential links, version checks, and update management  
+- **Support & Links** keeps you connected to our landing page  
+- **Wiki** and **Issues** direct you to comprehensive documentation and efficient support channels  
+- **Update/Download** & **Restart** streamline the upgrade process  
 
-- The **Info Panel** helps you keep your Mektools installation up to date, access support resources, and track issues efficiently.  
-- Whenever you encounter a problem or have feedback, please open an issue on GitHub. This keeps everything organized and lets us respond more quickly.
+For more details on other panels and features, check out our [Home](./Home.md) page or open an issue if you need assistance.
 
----
+**Thank you for using Mektools!**
 
-**Thank you for using Mektools!**  
-_If you have further questions about the Info Panel, feel free to open an issue or consult the [Home](./Home.md) page for additional resources._
