@@ -91,6 +91,6 @@ The Meddle Import window allows you to **select your Meddle-exported GLTF**.
 - Experimental features (such as **Spline-IK Tail**) are in early development.  
 
 For more information on general import settings, visit the [Import Panel](./Import-Panel).  
-For add-on configuration options, visit the [Add-on Preferences](../preferences).  
+For add-on configuration options, visit the [Add-on Preferences](./preferences).  
 
 **Thank you for using Mektools!**
