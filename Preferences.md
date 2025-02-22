@@ -64,13 +64,5 @@ However, if you **still need them**, you can enable them here.
 
 ---
 
-## Summary
-
-- Mektools **hides** unnecessary features by default to keep the interface clean.  
-- You can **enable only the tools you need** in the **Add-on Preferences**.  
-- **Experimental features** may be unstable but provide **early access to upcoming tools**.  
-- **Legacy buttons** bring back older features but are **no longer officially supported**.  
-
 For further information on specific tools, check out the **Wiki pages linked above**.
 
-**Thank you for using Mektools!**
