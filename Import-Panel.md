@@ -13,10 +13,10 @@ Some of these functions are **legacy features** and are either undocumented or s
 | **TexTools Import** | Imports character models from TexTools. **This feature is outdated** and is either being deprecated or revised. It is currently **undocumented**. |
 | **Import Shaders** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
 | **Apply Shaders**  | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
-| **Rigs**           | **Legacy feature**. Allows importing individual Mektools rigs for a selected race **without** any mesh. Useful for rig prototyping. |
-| **Fix Backface Culling** | **Legacy feature**. This button is **undocumented**. |
-| **Clear Custom Normals** | **Legacy feature**. This button is **undocumented**. |
-| **Clear Parents** | **Legacy feature**. Removes parenting from selected objects **while keeping transforms**. **Undocumented**. |
+| **Rigs**           | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). Allows importing individual Mektools rigs for a selected race **without** any mesh. Useful for rig prototyping. |
+| **Fix Backface Culling** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
+| **Clear Custom Normals** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). This button is **undocumented**. |
+| **Clear Parents** | **Legacy feature**. Can be enabled in the [Legacy Settings](../preferences). Removes parenting from selected objects **while keeping transforms**. **Undocumented**. |
 
 ---
 
