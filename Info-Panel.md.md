@@ -15,7 +15,7 @@ The **Info Panel** in Mektools is your quick-access hub for links, updates, and 
 
 ## Developer Notes
 
-**¹**  
+>**¹**  
 > This compares your local `manifest.json` (which stores current version and branch) with the online manifest on the corresponding Git branch to determine if an update is available.
 
 **²**  
