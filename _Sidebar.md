@@ -12,7 +12,7 @@
   - [Pose Import](Pose-Import)
   - [Pose Export](Pose-Export)
 - [GLTF Export Panel](GLTF-Export-Panel)
-- [Actor Panel](Actor-Panel)
+- [Pins Panel](Pins-Panel)
 
 ## Other Resources
 - [Operator-&-Panel-IDs](Mektools-Operator-&-Panel-IDs)
