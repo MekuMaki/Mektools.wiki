@@ -1,40 +1,49 @@
-# Actor Panel
+# Pins Panel
 
-The **Actor Panel** is an **experimental** feature in Mektools that provides an easier way to manage and switch between armatures (actors) in your Blender scene. It’s currently in development and may change or expand in future updates.
+The **Pins Panel** is an **experimental** feature in Mektools designed to help you organize, access, and manage important objects in your Blender scene — not just armatures, but **any** object. It's a refactored and extended version of the original *Actor List*, offering more flexibility and control. The feature is still evolving and may change in future updates.
 
 ---
 
 ## Panel Overview
 
-| **Feature**            | **Description**                                                                                                                                     |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Panel Activation¹**  | Enable this panel under **Mektools Add-on Preferences → Experimental Tab**. Once activated, a new "Actor" tab appears in the Mektools interface.     |
-| **Refresh Button²**    | Updates the **Actor List** by detecting available armatures in the current scene. This refresh happens automatically when you import a new character. |
-| **Actor List³**        | Displays the detected armatures. Selecting one here retains your current mode (e.g., Pose Mode), so there’s no need to jump back to Object Mode.      |
+| **Feature**             | **Description**                                                                                                                                           |
+|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Panel Activation¹**   | Enable this panel under **Mektools Add-on Preferences → Experimental Tab**. Once enabled, a new "Pins" tab appears in the Mektools UI.                   |
+| **Add/Remove Pins**     | Add or remove any object in your scene to/from the Pins list. Works with any object type — not limited to just armatures.                                |
+| **Pin Selection**       | Selecting a pinned object attempts to preserve your current mode (e.g., Edit Mode or Pose Mode). Falls back to Object Mode if the previous mode isn't valid. |
+| **Hide Pin**            | Hides the selected pin **and all its children**. This is different from simply pressing `H` — it's meant for hierarchical hiding, not just individual objects. |
+| **Hide Armature Only**  | Lets you hide/unhide only the armature associated with a pin, independently from its meshes or other children.                                            |
+| **Duplicate Pin**       | Duplicates the pinned object **along with all its children**, with an optional toggle to duplicate the entire collection it belongs to.                   |
+| **Delete Pin**          | Deletes the pinned object and all of its children from the scene.                                                                                         |
 
 ---
 
 ## Developer Notes
 
 > **1. Panel Activation**  
-> This feature is **off by default**. You must toggle it on in the Add-on Preferences’ “Experimental” section.  
-> *(We’ll add a dedicated page for Add-on Preferences soon.)*
+> This feature is **off by default**. You must enable it in the Add-on Preferences under the "Experimental" section.
 
-> **2. Refresh Button**  
-> Internally calls `bpy.ops.mektools.ot_refresh_actors()` to repopulate the actor list. This also triggers automatically when a character is imported.
 
-> **3. Actor List**  
-> Currently only selects armatures from the list. **Manually selecting** an armature in the scene **will not** change the highlighted actor in the Actor Panel.
+> **3. Context Switching**  
+> Selecting a pinned object attempts to preserve your working mode (e.g., Pose Mode, Edit Mode). If that mode isn’t valid for the selected object, it defaults to Object Mode.
 
 ---
 
 ## In Development
 
-This feature is **actively evolving**. Planned capabilities include:
-- **Simple Actor Renaming** without altering the underlying armature name  
-- **Duplicating Actors** (and associated meshes/collections)  
-- **Deleting Actors** to remove armature, meshes, and leftover collections  
-- **Swapping Meshes** on an existing actor with new character imports  
-- **Rig Updates**, such as switching to newer or different rig setups (e.g., different FFXIV races)
+The **Pins** feature is still under active development. Current and upcoming plans include:
+
+- Full support for managing **any object type**, not just armatures  
+- **Context-aware switching** when selecting pins  
+- **Hierarchical actions** like duplicating or deleting children automatically  
+- More fine-grained **visibility controls** for different object components  
+- Support for **collection-aware** operations  
 
 ---
+
+## Notes & Warnings
+
+- You can pin or unpin objects at any time — there's no restriction.
+- Pin deletion is **destructive**: it removes the object and its children.
+- If you encounter **performance issues**, consider reverting to a previous version and report the issue on GitHub.
+- This feature is **experimental**. Use with caution in production scenes.
