@@ -2,7 +2,7 @@
 
 The **Pins Panel** is an **experimental** feature in Mektools designed to help you organize, access, and manage important objects in your Blender scene — not just armatures, but **any** object. It's a refactored and extended version of the original *Actor List*, offering more flexibility and control. The feature is still evolving and may change in future updates.
 
-![sample](https://imgur.com/CDMH4OL)
+![image](https://github.com/user-attachments/assets/ba1c964f-af88-478b-a806-fd6bc7605f41)
 
 ---
 
