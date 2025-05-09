@@ -13,6 +13,7 @@
   - [Pose Export](Pose-Export)
 - [GLTF Export Panel](GLTF-Export-Panel)
 - [Pins Panel](Pins-Panel)
+- [Projection Plane](OPP)
 
 ## Other Resources
 - [Operator-&-Panel-IDs](Mektools-Operator-&-Panel-IDs)
